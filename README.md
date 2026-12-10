@@ -125,8 +125,8 @@ Keamanan dasar yang sudah ada: kueri berparameter (anti SQL injection), semua ke
 
 **Catatan penting:** pengujian otomatis dijalankan dengan SQLite karena MySQL tidak tersedia di lingkungan pembuatan. Kode PHP-nya sama, hanya driver database yang diganti. Jalankan skenario uji di atas sekali lagi di Laragon (MySQL) sebelum demonstrasi, karena fitur harga dan pemakaian harian ditambahkan setelah pengujian otomatis itu.
 
-## 8. Catatan untuk kelompok
+## 8. Catatan
 
-- Panduan meminta pencatatan bagian yang dibantu AI. Aplikasi ini dibuat dengan bantuan Claude; catat di log kegiatan, dan pastikan setiap anggota paham alur dan kodenya.
+- Aplikasi ini dibuat dengan bantuan Claude.
 - Struktur kode: `includes/bootstrap.php` (database, keamanan, aturan stok), `includes/layout.php` (kerangka halaman), satu file PHP per halaman, `assets/` (CSS dan JS).
 - Pengembangan lanjutan (di luar lingkup): konversi satuan (rim ke lembar), pengelolaan akun pengguna, ekspor laporan ke Excel/PDF, pencatatan harga per transaksi, backup otomatis, dukungan banyak toko.
